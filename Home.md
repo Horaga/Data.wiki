@@ -1,4 +1,4 @@
-                                                           A list of learning projects: 
+                                             A list of learning projects: 
 ***
 
 
