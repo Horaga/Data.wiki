@@ -10,4 +10,4 @@
 
 > > [The GitHub History of the Scala Language](https://app.datacamp.com/workspace/w/b6e4ad22-9185-415b-b593-171d681ab405)
 
->> [Summer 2016 Olympics data Analysis](https://github.com/Horaga/Data/blob/main/Summer%202016%20Olympics%20Data%20Study)
+>> [Summer 2016 Olympics data Analysis](https://github.com/Horaga/Data/tree/main/Olympics%202016%20Data%20Analysis)
