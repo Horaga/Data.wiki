@@ -13,3 +13,5 @@
 >> [Summer 2016 Olympics data Analysis](https://github.com/Horaga/Data/tree/main/Olympics%202016%20Data%20Analysis)
 
 > > [Solar Incidence on states of Brazil](https://github.com/Horaga/Data/tree/main/Solar%20Incidence)
+
+>>[A Visual History of Nobel Prize Winners](https://app.datacamp.com/workspace/w/2fb805f9-aabe-43f7-a81d-0d3e2f18a94e)
